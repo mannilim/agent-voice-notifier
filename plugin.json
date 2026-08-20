@@ -1,0 +1,6 @@
+{
+  "name": "agent-voice-notifier",
+  "description": "Event-driven local OS voice notifications for coding agents: silent while working, speak only when user attention is needed or the task ends."
+}
+
+

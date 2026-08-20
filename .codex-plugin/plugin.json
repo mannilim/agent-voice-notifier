@@ -1,0 +1,33 @@
+{
+  "name": "agent-voice-notifier",
+  "version": "0.1.0",
+  "description": "Short local OS voice notifications for Codex: attention, completion, and unrecoverable failure events only.",
+  "author": {
+    "name": "manix"
+  },
+  "license": "MIT",
+  "keywords": [
+    "voice",
+    "tts",
+    "notifications",
+    "codex",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Voice Notifier",
+    "shortDescription": "Terminal event voice notifications",
+    "longDescription": "Notify through local OS text-to-speech only when an agent needs user attention, completes a task, or reaches unrecoverable failure.",
+    "developerName": "manix",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions"
+    ],
+    "defaultPrompt": [
+      "Use agent-voice-notifier for terminal event notifications.",
+      "Enable automatic voice summaries for attention, complete, and failed events.",
+      "Check the agent-voice-notifier notification configuration."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

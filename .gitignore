@@ -1,0 +1,30 @@
+# Local workspace output
+workspace/*
+!workspace/.gitkeep
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+logs/
+skills/agent-voice-notifier/logs/
+skills/agent-voice-notifier/config/state.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Editors
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

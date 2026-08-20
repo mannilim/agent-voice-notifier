@@ -1,0 +1,34 @@
+{
+  "enabled": true,
+  "default_behavior": true,
+  "language": "zh-TW",
+  "voice": "auto",
+  "speech": {
+    "rate_percent": 110
+  },
+  "events": {
+    "attention": true,
+    "complete": true,
+    "failed": true
+  },
+  "anti_spam": {
+    "enabled": true,
+    "minimum_interval_seconds": 10
+  },
+  "concurrency": {
+    "mode": "sequential",
+    "mutex_name": "Global\\AgentVoiceNotifier",
+    "lock_timeout_seconds": 30
+  },
+  "agents": {
+    "codex": {
+      "default_behavior": true
+    },
+    "claude-code": {
+      "default_behavior": true
+    },
+    "gemini": {
+      "default_behavior": true
+    }
+  }
+}

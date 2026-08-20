@@ -1,0 +1,20 @@
+{
+  "name": "agent-voice-notifier",
+  "interface": {
+    "displayName": "Agent Voice Notifier"
+  },
+  "plugins": [
+    {
+      "name": "agent-voice-notifier",
+      "source": {
+        "source": "local",
+        "path": "."
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
